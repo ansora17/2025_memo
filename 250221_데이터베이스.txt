@@ -1,0 +1,9 @@
+2502021
+
+<데이터베이스>
+CRUD
+
+Create 데이터 삽입
+Read 데이터 조회
+Update 데이터 업데이트
+Delete 데이터 삭제

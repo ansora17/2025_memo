@@ -1,0 +1,19 @@
+250205
+
+<변수는 변하는수>
+
+-Primitive Types : 저장소에 그냥 저장
+-Objeect Ttpes: 주소값만 존재 
+
+
+hanSungYong : 카멜표기법
+my_yera_number : 스네이크 표기법
+
+
+body 20em = 320px
+1em = 16px
+
+
+
+
+

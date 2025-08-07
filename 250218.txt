@@ -1,0 +1,18 @@
+
+
+
+
+
+폰트조사 
+
+h2{font-size : 32px ; font-weight: 400;}
+(폰트 웨이트 = 볼드처리)
+h3{font-size : 20px}
+h4{font-size : 18px}
+.menu{}
+메뉴 폰트 사이즈 지정
+
+
+본문관련 글자 크기 지정
+
+<!--an-->

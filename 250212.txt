@@ -1,0 +1,21 @@
+250212
+
+html
+
+link.css --> 컨트롤+클릭 : ccs파일 별도 생성
+
+
+<style>
+클래스명 작성시 한칸 띄기는 자식 태그를 지칭할때
+ex) 
+
+<style>
+
+.boxWrap *.box*
+
+<div class = boxWrap>
+  <div class = box></div>
+</div> 
+ 
+
+

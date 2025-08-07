@@ -1,0 +1,15 @@
+250218
+
+클래스만들때 set --> change로 보통 바꿔서 사용함
+
+get = 해당 클래스에 private 사용으로 다른 class에 있는 인자값을 
+        대입할수 없어서 getter을 사용하여 대입시킴
+
+set = private 사용으로 인자값을 새로 지정하여 세팅을 새롭게 하는것
+
+List 사용시 add/get/size 매소드 사용
+
+
+사이트 선정 
+gdweb dbcut
+bootstrap기본, slide(swiper)

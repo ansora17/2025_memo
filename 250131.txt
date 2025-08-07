@@ -1,0 +1,11 @@
+250131
+
+git add 파일명
+git commit -m "first"
+
+git branch 이름
+git checkout 이름
+
+absolute : margin 0 auto 안먹음
+relative : 
+

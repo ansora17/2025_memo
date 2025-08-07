@@ -1,0 +1,7 @@
+rfce
+
+npx create-react-app myproject
+App.js(component : 만들고,등록,사용) :첫글자 무조건 대문자 /import,export, defalt
+
+
+

@@ -1,0 +1,14 @@
+npm i로 노드모듈스 설치
+텔윈드 깔기/사스깔기
+엑시오스 깔기
+라우터깔기
+npm install react-router-dom
+
+main.jsx 에서 브라우져 라우터를 넣어줌
+createRoot(document.getElementById("root")).render(
+  <BrowserRout>
+    <App />
+  </BrowserRout>
+);
+
+

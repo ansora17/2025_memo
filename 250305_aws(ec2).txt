@@ -1,0 +1,37 @@
+<aws ec2>
+
+
+ls : 현재폴더 확인
+cd .. : 상위폴더로 이동
+vi index.html
+i : 인설트
+shift+insert
+esc
+: + wq 
+cat index.html
+pwd :  현재경로확인
+
+
+sudo passwd
+su
+apt update
+apt install -y nginx
+systemctl start nginx
+pwe 
+aws ec2 -> 80port /0.0.0.0/0 add 
+
+
+mkdir test
+ls
+cd test
+
+nginx 80포트의 경로 /var/www/htmls
+/home/ubuntu 경로 변경
+
+home
+chmod -R 755 ubuntu
+git clone ~
+vi /etc/nginx/sites-available/default 경로 수정
+systemctl resrart nginx 
+-->ip주소 뒤에 깃허브 경로명을 붙여서 enter
+

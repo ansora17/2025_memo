@@ -1,0 +1,15 @@
+본인 파일 가져올때 
+
+docker login
+docker push 레파지토리/이미지명:0.1.0
+docker tag 이미지명 레파지토리/이미지명:0.1.0
+docker images 이미지명 확인
+
+
+다른사람 파일 가져올때 
+
+기존 컨테이너 모두 스탑
+docker pull docker.io/레파지토리명/이미지명:0.1.0 
+docker images로 확인
+docker run -d --name (임의이름) -p 80:80 레파지토리명/이미지명:0.1.0
+

@@ -1,0 +1,19 @@
+25-01-23
+
+-블럭단위 태크
+
+<h1>
+<p>
+<ul>
+<li>
+<div>
+
+- id 태그의 이름은 하나만 존재해야한다
+
+- 태그(div)1점
+  class(container)10점
+  태그 class(p.container)11점
+
+- src(sorce) : 이미지 경로
+- alt :대체 텍스트(이미지대신 대체되는 텍스트)
+- justify-content: 횡으로 옯기는 태그

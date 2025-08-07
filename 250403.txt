@@ -1,0 +1,14 @@
+npm create vite@latest 04react-sass
+
+cd 04react-sass
+
+npm install
+
+npm i sass     
+
+npm run dev
+
+firstimage : 이미지
+addr1 : 주소 
+mapx: "125.1125145360",
+mapy: "34.0740166502",

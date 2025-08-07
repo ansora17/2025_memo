@@ -1,0 +1,24 @@
+Authorization
+
+KakaoAK 26ea4794cce98abeb3aeced02a71f92c
+
+lg사이트
+
+스프링뷰트
+제이쿼리
+부트스트랩
+슬릭슬라이더
+jsp
+mysql
+
+
+
+aws,ec2,myslq,spring
+container,back,db
+
+
+
+/writeForm
+/list
+
+<a href="./" class = "nav-link">

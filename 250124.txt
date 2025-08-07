@@ -1,0 +1,54 @@
+250124
+**box-sizing: border-box:박스 안쪽으로 밀어넣는것
+위 태그가 없으면 다른 블럭에 패딩값과 보더값을 넣었을때
+각 패딩값, 보더값 이외 값이 플러스 되어 의도되로 되지않음
+
+<html>=골격
+
+block 단위 태그
+div .... h1~h6,p,ul>li
+
+inline 단위 태그
+a, ing, span
+
+<css>=색상, 레이아웃, 크기
+- display : none/block/inline/inline-block/flex
+
+*가운데정렬
+text (부모 정렬하는것)
+flex (부모 정렬하는것)
+margin: 0 auto(본인을 정렬하는것)
+
+(1)
+-text-align:텍스트 정렬
+-line-height:줄간격
+
+(2)
+-display : flex
+-justify-content :center
+-align-items: center
+
+(3)
+-magine-lfte : auto(창의 왼쪽끝에 붙어서 움직임)
+-magine-right : auto(창의 오른쪽끝에 붙어서 움직임)
+
+*표기명명
+카멜법(낙타등)
+단어두개가 붙을대 앞단어 뒤에오는 단어 
+첫번재 스펠링은 대문자로 표기됨 
+
+
+<피그마>
+
+
+javascript=
+
+
+git --version
+git initgit
+git add *
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/ansora17/2025ai_web.git
+git push -u origin main
+

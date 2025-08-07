@@ -1,0 +1,50 @@
+250220
+
+doker images :파일명
+doker pull push mysql:latest
+doker push 
+
+docker imges (이미지 확인)
+docker ps (실행중인 컨테이너 상태 보여줌)
+docker ps -a (스탑된 컨테이서 상태까지 보여줌)
+docker rm (내 이름) 컨테이너 삭제 (컨테이너 삭제 위해서는 stop을 선행해야함)
+docker rmi (이미지 이름) 이미지 삭제 (컨테이너를 삭제해야 이미지 삭제가 가능)
+
+docker pull  + (내 이름) 이미지 다운로드 
+docker run -d --name {myMysql} -p 3306:3306 -e MYSQL_ROOT_PASSWORD=1234 {이미지명} (다운받은 이미지를 컨테이너에 올린다)
+3306 =  mysql 포트임 
+
+docker exec -it mymysql /bin/bash : 리눅스 접속
+mysql -u root -p -> 패스워드 = mysql로 접속
+ls/cd/cd..
+
+show databases : 
+create database school;
+use school;
+create table student(name varchar(50));
+create table exam(score varchar(50));
+create table subject(score varchar(50));
+
+show tables;
+=============================================================================
+docker run -d --name websever -p 80:80 nginx (이미지 별도 다운없이 명령해도 되는 코드)
+docker pull nginx:latest
+localhost:8080/  톰캣 포트
+3306 mysal 포트
+80 nginx 포트
+
+cd 250224_menu (change 디렉토리)
+dir (확인용)
+docker cp index.html webserver:/usr/share/nginx/html/index.html
+
+
+docker build -t myFirstDocker . 
+
+
+
+
+
+
+
+
+

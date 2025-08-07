@@ -1,0 +1,42 @@
+250225
+
+인스턴스 생성은 힙메모리에 저장
+메소드의 이름만 온게 추상화
+tostring 과 show info의 차임점 알기
+
+
+use school;
+create table sales (); - 테이블 생성
+id int auto_increment primary key,
+
+속성 
+id
+product
+퀀티티
+price
+date
+
+
+use school;
+create table sales ( --> 속성을 만듦)
+	id int auto_increment primary key,
+	product varchar(50),
+	quantity int,
+	price decimal(10,2),
+	sale_date date
+	); 
+
+
+desc sales ; (디스크립션 : 정보보기)
+
+select * from sales;
+desc sales ;
+insert into sales (product,quantity,price,sale_date) values ('Apple',10,1.50,'2025-01-01'); (--> 데이터 베이스 값을 넘)
+insert into sales (product,quantity,price,sale_date) values ('Banana',20,0.75,'2025-01-02');
+insert into sales (product,quantity,price,sale_date) values ('Apple',15,1.50,'2025-01-03');
+insert into sales (product,quantity,price,sale_date) values ('Orange',5,2.00,'2025-01-04');
+insert into sales (product,quantity,price,sale_date) values ('Banana',25,0.80,'2025-01-05');
+
+delete from sales where id = 2; (--> 데이터 삭제
+
+

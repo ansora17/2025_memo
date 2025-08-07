@@ -1,0 +1,5 @@
+java spring start
+jsp 설정(gradle,application)/webapp
+jsp 파일생성
+controller.java 작성(jsp mapping
+form,aciton

@@ -1,0 +1,89 @@
+daechul7979
+    <section class="container"></section>
+    <!-- ksy10703 -->
+    <section class="container"></section>
+    <section class="container">
+      <div class="row">
+        <div class="col-lg-9">
+          <div class="text">
+            <h3>이벤트</h3>
+            <h3>전체보기</h3>
+          </div>
+          <div class="row">
+            <div class="col-md-4">
+              <div class="card">
+                <img src="img/01_traveler.png" class="card-img-top" alt="..." />
+                <div class="card-body">
+                  <h5 class="card-title">
+                    보험료를 포인트로 여행자보험 알아보기
+                  </h5>
+                  <p class="card-text">2025.01.01~2025.03.31</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card">
+                <img
+                  src="img/02_twowheeler_510x336.png"
+                  class="card-img-top"
+                  alt="..."
+                />
+                <div class="card-body">
+                  <h5 class="card-title">
+                    라이딩의 필수템 이륜차보험 상품권 혜택
+                  </h5>
+                  <p class="card-text">2025.01.01~2025.03.31</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card">
+                <img src="img/03_meritz.png" class="card-img-top" alt="..." />
+                <div class="card-body">
+                  <h5 class="card-title">
+                    메리츠 펫보험 가입&결제 시 최대 3만원 신세계상품권 혜택
+                  </h5>
+                  <p class="card-text">2025.01.01~2025.03.31</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3">
+          <div class="text1">
+            <h3>보험상담</h3>
+          </div>
+          <div class="card">
+            <div class="card-body">
+              <h5 class="card-title text-center" style="font-size: 16px">
+                필요한 보험 간편하게 알아보세요! <br />상담신청 하시면 전문
+                상담원이 <br />직접 연락드립니다.
+              </h5>
+              <img
+                src="img/img-maincon04-01-new.png"
+                class="card-img-top1 d-block m-auto"
+                alt="..."
+              />
+              <a href="#" class="btn btn-primary d-block">자세히 보기</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- maureensmoon -->
+    <footer class="container"></footer>
+
+
+          <swiper-slide class="back bg2 ps-4 pt-4 ps-md-5 pt-md-5">
+            <h4 class="text " >자동차보험,<br>차량별로 상품권 혜택 제공</h4>
+            <h5 class="text text-muted" >삼성카드에서 결제하고<br>신세계상품권 받아가세요~</h5>
+         </swiper-slide>
+          <swiper-slide class="back bg3 ps-4 pt-4 ps-md-5 pt-md-5">
+        <h4 class="text " >우리집 댕냥이 펫보험은<br>메리츠화재 펫퍼민트</h4>
+  </swiper-slide>
+  <swiper-slide class="back bg4 ps-4 pt-4 ps-md-5 pt-md-5">
+    <h4 class="text " >보험료 최대 10,000원 할인<br>삼성 ID TIVA 카드</h4>
+    <h5 class="text text-muted" >병원, 약국, 할인점에서도 할인!</h5>
+  </swiper-slide>
